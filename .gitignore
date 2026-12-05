@@ -1,2 +1,5 @@
 .ipynb_checkpoints/
 .~lock*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
